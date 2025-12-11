@@ -1,0 +1,4 @@
+name: EnderDragonDropElytra
+version: '0.1'
+main: org.ddaodan.enderDragonDropElytra.EnderDragonDropElytra
+api-version: '1.20'
